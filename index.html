@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14251d">
+<title>Geo Report Camera</title>
+
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+
+<header>
+  <div class="logo">G</div>
+  <div>
+    <b>GEO REPORT CAMERA</b>
+    <small>กล้องถ่ายภาพพร้อมวันเวลาและพิกัด</small>
+  </div>
+</header>
+
+<main>
+
+  <div class="camera-box">
+
+    <video id="video" autoplay playsinline muted></video>
+
+    <div id="placeholder">
+      <div style="font-size:45px">📷</div>
+      <b>พร้อมเริ่มถ่ายภาพ</b>
+      <small>กดเปิดกล้องเพื่อเริ่มใช้งาน</small>
+    </div>
+
+    <div id="watermarkPreview" class="watermark hidden">
+      <div id="dateText">กำลังอ่านเวลา...</div>
+      <div id="gpsText">กำลังค้นหาพิกัด...</div>
+    </div>
+
+  </div>
+
+  <div class="buttons">
+
+    <button id="startBtn" class="green">
+      เปิดกล้อง
+    </button>
+
+    <button id="switchBtn" disabled>
+      สลับกล้อง
+    </button>
+
+    <button id="captureBtn" class="capture" disabled>
+      📸 ถ่ายภาพ
+    </button>
+
+  </div>
+
+  <div class="status-box">
+
+    <div>
+      GPS:
+      <b id="gpsStatus">ยังไม่ได้เริ่ม</b>
+    </div>
+
+    <div>
+      เวลา:
+      <b id="timeStatus">รอตรวจสอบ</b>
+    </div>
+
+    <div>
+      เครือข่าย:
+      <b id="networkStatus">กำลังตรวจสอบ</b>
+    </div>
+
+  </div>
+
+  <section id="result" class="hidden">
+
+    <h3>ภาพถ่ายล่าสุด</h3>
+
+    <div id="trustLabel"></div>
+
+    <img id="photo" alt="ภาพรายงาน">
+
+    <div class="buttons">
+
+      <button id="saveBtn" class="green">
+        บันทึกภาพลงเครื่อง
+      </button>
+
+      <button id="retakeBtn">
+        ถ่ายใหม่
+      </button>
+
+    </div>
+
+  </section>
+
+  <p class="note">
+    ระบบไม่อนุญาตให้นำภาพจาก Gallery มาใช้
+    ภาพจะถูกสร้างจากกล้องโดยตรง
+    และไม่มีการอัปโหลดภาพไปยัง Cloud
+  </p>
+
+</main>
+
+<div id="toast"></div>
+
+<script src="app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,175 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f1f4f1;
+  color: #17251d;
+  font-family: system-ui, sans-serif;
+}
+
+header {
+  background: #14251d;
+  color: white;
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+header .logo {
+  width: 40px;
+  height: 40px;
+  background: #238451;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  font-size: 23px;
+  font-weight: bold;
+}
+
+header small {
+  display: block;
+  color: #bdc9c1;
+  font-size: 11px;
+  margin-top: 3px;
+}
+
+main {
+  max-width: 600px;
+  margin: auto;
+  padding: 14px;
+}
+
+.camera-box {
+  position: relative;
+  background: #111;
+  border-radius: 14px;
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+}
+
+video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+#placeholder {
+  position: absolute;
+  inset: 0;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 8px;
+}
+
+#placeholder small {
+  color: #ccc;
+}
+
+.watermark {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  right: 10px;
+  background: rgba(0,0,0,.75);
+  color: white;
+  padding: 10px;
+  border-radius: 7px;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 9px;
+  margin-top: 12px;
+}
+
+button {
+  border: 0;
+  border-radius: 10px;
+  padding: 13px 8px;
+  font-size: 14px;
+  font-weight: bold;
+  background: #e1e9e3;
+  color: #244331;
+}
+
+button:disabled {
+  opacity: .4;
+}
+
+.green {
+  background: #197747;
+  color: white;
+}
+
+.capture {
+  grid-column: 1 / -1;
+  background: #14251d;
+  color: white;
+  padding: 16px;
+}
+
+.status-box {
+  background: white;
+  padding: 13px;
+  border-radius: 12px;
+  margin-top: 12px;
+  font-size: 12px;
+  line-height: 2;
+}
+
+.status-box b {
+  color: #197747;
+}
+
+#result {
+  background: white;
+  margin-top: 15px;
+  padding: 12px;
+  border-radius: 12px;
+}
+
+#result img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+#trustLabel {
+  font-size: 12px;
+  margin-bottom: 8px;
+  color: #765c19;
+}
+
+.note {
+  font-size: 11px;
+  color: #718078;
+  line-height: 1.7;
+  margin-top: 15px;
+}
+
+#toast {
+  display: none;
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #14251d;
+  color: white;
+  padding: 12px 18px;
+  border-radius: 10px;
+  font-size: 12px;
+  max-width: 90%;
+}

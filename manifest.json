@@ -1,0 +1,12 @@
+
+{
+  "name": "Geo Report Camera",
+  "short_name": "GeoReport",
+  "description": "กล้องถ่ายภาพรายงานพร้อมพิกัด GPS",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f1f4f1",
+  "theme_color": "#14251d"
+}
