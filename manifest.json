@@ -1,12 +1,25 @@
-
 {
   "name": "Geo Report Camera",
   "short_name": "GeoReport",
-  "description": "กล้องถ่ายภาพรายงานพร้อมพิกัด GPS",
+  "description": "กล้องถ่ายภาพพร้อมวันเวลาและพิกัด GPS",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#f1f4f1",
-  "theme_color": "#14251d"
+  "background_color": "#14251d",
+  "theme_color": "#14251d",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
 }
